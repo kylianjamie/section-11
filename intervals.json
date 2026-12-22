@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:04:33.862064",
+  "generated_at": "2026-12-22T13:32:52.398870",
   "schema_version": 1,
   "version": "3.139",
   "script_hash": "643c6e9c8b36",
@@ -350,6 +350,126 @@
         }
       ],
       "zone_basis": "hr"
+    },
+    {
+      "activity_id": "i226366059",
+      "date": "2026-12-22",
+      "start_datetime": "2026-12-22T13:49:07",
+      "type": "Run",
+      "name": "Groningen - Basis",
+      "interval_summary": [
+        "1x 6m16s 122bpm",
+        "5x 6m12s 151bpm",
+        "1x 46s 155bpm",
+        "1x 6s 157bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "376s@122bpm86rpm",
+          "duration_secs": 376,
+          "moving_secs": 376,
+          "start_secs": 0,
+          "end_secs": 376,
+          "avg_hr": 122,
+          "max_hr": 137,
+          "min_hr": 78,
+          "avg_cadence": 85.95744,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "372s@151bpm87rpm",
+          "duration_secs": 369,
+          "moving_secs": 369,
+          "start_secs": 376,
+          "end_secs": 745,
+          "avg_hr": 143,
+          "max_hr": 150,
+          "min_hr": 134,
+          "avg_cadence": 87.57723,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "372s@151bpm87rpm",
+          "duration_secs": 362,
+          "moving_secs": 362,
+          "start_secs": 745,
+          "end_secs": 1107,
+          "avg_hr": 150,
+          "max_hr": 155,
+          "min_hr": 143,
+          "avg_cadence": 87.66299,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "372s@151bpm87rpm",
+          "duration_secs": 375,
+          "moving_secs": 375,
+          "start_secs": 1107,
+          "end_secs": 1482,
+          "avg_hr": 152,
+          "max_hr": 158,
+          "min_hr": 148,
+          "avg_cadence": 86.986664,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "372s@151bpm87rpm",
+          "duration_secs": 375,
+          "moving_secs": 375,
+          "start_secs": 1482,
+          "end_secs": 1857,
+          "avg_hr": 154,
+          "max_hr": 160,
+          "min_hr": 147,
+          "avg_cadence": 87.13333,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "372s@151bpm87rpm",
+          "duration_secs": 378,
+          "moving_secs": 378,
+          "start_secs": 1857,
+          "end_secs": 2235,
+          "avg_hr": 156,
+          "max_hr": 162,
+          "min_hr": 153,
+          "avg_cadence": 85.835976,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "46s@155bpm85rpm",
+          "duration_secs": 46,
+          "moving_secs": 46,
+          "start_secs": 2235,
+          "end_secs": 2281,
+          "avg_hr": 155,
+          "max_hr": 158,
+          "min_hr": 151,
+          "avg_cadence": 85.41304,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "6s@157bpm85rpm",
+          "duration_secs": 6,
+          "moving_secs": 6,
+          "start_secs": 2281,
+          "end_secs": 2287,
+          "avg_hr": 157,
+          "max_hr": 159,
+          "min_hr": 157,
+          "avg_cadence": 85.0,
+          "zone": 3
+        }
+      ],
+      "zone_basis": "hr"
     }
   ],
   "fetch_state": {
@@ -405,6 +525,25 @@
         "last_attempt": "2026-12-20T17:32:44.515842",
         "status": "tombstone",
         "reason": "retry_expired"
+      }
+    },
+    "i226366059": {
+      "date": "2026-12-22",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-22T13:32:52.398870",
+        "last_attempt": "2026-12-22T13:32:52.398870",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-22T13:30:34.637+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-22T13:32:52.398870",
+        "last_attempt": "2026-12-22T13:32:52.398870",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-22T13:37:52.398870"
       }
     }
   }
