@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:03:50.921335",
+  "generated_at": "2026-12-27T10:32:39.497608",
   "schema_version": 1,
   "version": "3.139",
   "script_hash": "643c6e9c8b36",
@@ -376,6 +376,176 @@
         }
       ],
       "zone_basis": "hr"
+    },
+    {
+      "activity_id": "i228341200",
+      "date": "2026-12-27",
+      "start_datetime": "2026-12-27T09:59:43",
+      "type": "Run",
+      "name": "Groningen - Basis",
+      "interval_summary": [
+        "1x 6m17s 125bpm",
+        "8x 6m7s 152bpm",
+        "2x 4m5s 155bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "377s@125bpm86rpm",
+          "duration_secs": 377,
+          "moving_secs": 377,
+          "start_secs": 0,
+          "end_secs": 377,
+          "avg_hr": 125,
+          "max_hr": 136,
+          "min_hr": 83,
+          "avg_cadence": 85.53581,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "moving_secs": 1,
+          "start_secs": 377,
+          "end_secs": 378,
+          "avg_hr": 136,
+          "max_hr": 136,
+          "min_hr": 136,
+          "avg_cadence": 87.0,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "367s@152bpm88rpm",
+          "duration_secs": 363,
+          "moving_secs": 363,
+          "start_secs": 378,
+          "end_secs": 741,
+          "avg_hr": 142,
+          "max_hr": 148,
+          "min_hr": 134,
+          "avg_cadence": 88.04683,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "367s@152bpm88rpm",
+          "duration_secs": 361,
+          "moving_secs": 361,
+          "start_secs": 741,
+          "end_secs": 1102,
+          "avg_hr": 150,
+          "max_hr": 155,
+          "min_hr": 142,
+          "avg_cadence": 88.67036,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "367s@152bpm88rpm",
+          "duration_secs": 372,
+          "moving_secs": 372,
+          "start_secs": 1102,
+          "end_secs": 1474,
+          "avg_hr": 149,
+          "max_hr": 154,
+          "min_hr": 142,
+          "avg_cadence": 87.844086,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "367s@152bpm88rpm",
+          "duration_secs": 373,
+          "moving_secs": 373,
+          "start_secs": 1474,
+          "end_secs": 1847,
+          "avg_hr": 152,
+          "max_hr": 158,
+          "min_hr": 143,
+          "avg_cadence": 87.41287,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "367s@152bpm88rpm",
+          "duration_secs": 366,
+          "moving_secs": 366,
+          "start_secs": 1847,
+          "end_secs": 2213,
+          "avg_hr": 155,
+          "max_hr": 161,
+          "min_hr": 148,
+          "avg_cadence": 87.39071,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "367s@152bpm88rpm",
+          "duration_secs": 372,
+          "moving_secs": 372,
+          "start_secs": 2213,
+          "end_secs": 2585,
+          "avg_hr": 154,
+          "max_hr": 159,
+          "min_hr": 149,
+          "avg_cadence": 88.145164,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "367s@152bpm88rpm",
+          "duration_secs": 363,
+          "moving_secs": 363,
+          "start_secs": 2585,
+          "end_secs": 2948,
+          "avg_hr": 156,
+          "max_hr": 162,
+          "min_hr": 153,
+          "avg_cadence": 88.06612,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "245s@155bpm87rpm",
+          "duration_secs": 233,
+          "moving_secs": 233,
+          "start_secs": 2948,
+          "end_secs": 3181,
+          "avg_hr": 154,
+          "max_hr": 159,
+          "min_hr": 150,
+          "avg_cadence": 87.72103,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "367s@152bpm88rpm",
+          "duration_secs": 363,
+          "moving_secs": 363,
+          "start_secs": 3181,
+          "end_secs": 3544,
+          "avg_hr": 156,
+          "max_hr": 162,
+          "min_hr": 150,
+          "avg_cadence": 87.476585,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "245s@155bpm87rpm",
+          "duration_secs": 257,
+          "moving_secs": 257,
+          "start_secs": 3544,
+          "end_secs": 3801,
+          "avg_hr": 155,
+          "max_hr": 161,
+          "min_hr": 153,
+          "avg_cadence": 85.66537,
+          "zone": 3
+        }
+      ],
+      "zone_basis": "hr"
     }
   ],
   "fetch_state": {
@@ -431,6 +601,25 @@
         "last_attempt": "2026-12-25T12:33:50.037015",
         "status": "tombstone",
         "reason": "retry_expired"
+      }
+    },
+    "i228341200": {
+      "date": "2026-12-27",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-27T10:32:39.497608",
+        "last_attempt": "2026-12-27T10:32:39.497608",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-27T10:15:30.453+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-27T10:32:39.497608",
+        "last_attempt": "2026-12-27T10:32:39.497608",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-27T10:37:39.497608"
       }
     }
   }
